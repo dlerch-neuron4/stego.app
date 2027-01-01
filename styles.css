@@ -303,6 +303,20 @@ a {
    background-color: #e64a19;
 }
 
-
-
-
+.footer {
+   position: absolute;
+   bottom: 12px;
+   left: 0;
+   right: 0;
+   color: #9a9a9a;
+   font-size: 12px;
+}
+.footer a {
+   color: inherit;
+   font-weight: normal;
+   text-decoration: underline;
+}
+/* On short screens the buttons of this step reach the bottom */
+@media (max-height: 740px) {
+   .container:has(#method[style*="block"]) .footer { display: none; }
+}
