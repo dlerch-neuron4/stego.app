@@ -285,24 +285,6 @@ a {
    display: block;
 }
 
-.feedback-button {
-   z-index:100;
-   background-color: #ff5722;
-   color: #ffffff;
-   border: none;
-   padding: 9px;
-   font-size: 0.9em;
-   border-radius: 8px;
-   cursor: pointer;
-   width:50%;
-   margin:auto;
-   margin-bottom:10px;
-}
-
-.feedback-button:hover {
-   background-color: #e64a19;
-}
-
 .footer {
    position: absolute;
    bottom: 12px;
