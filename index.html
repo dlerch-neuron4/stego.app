@@ -3,14 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StegoApp: Hide your secret messages inside pictures</title>
-    <meta name="description" content="Use StegoApp to easily hide and extract messages from images. Steganography encoder and decoder. Steganography tool. Steganography image decoder for PNG and JPG files. Secure your secrets online with ease.">
-    <meta name="keywords" content="steganography, hide messages in images, secure image messaging, StegoApp, extract hidden messages, steganography decoder, steganography tools, steganography tool, steganography online, steganography image decoder, image steganography decoder, steganography decoder png, steganography decoder jpg, stego online">
+    <title>Hide Messages in Photos for Social Networks — StegoApp</title>
+    <meta name="description" content="Hide a secret message in a photo with a password and extract it later. StegoApp uses robust steganography, designed for pictures that are shared on social networks. It runs in your browser: photos are not uploaded.">
+    <link rel="canonical" href="https://stego.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stego.app/">
+    <meta property="og:title" content="Hide Messages in Photos for Social Networks — StegoApp">
+    <meta property="og:description" content="Hide a secret message in a photo with a password and extract it later. StegoApp uses robust steganography, designed for pictures that are shared on social networks. It runs in your browser: photos are not uploaded.">
+    <meta name="twitter:card" content="summary">
 
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="64x64">
     <script src="pyodide-0.26.2/pyodide.js"></script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3WK793L93Z"></script>
 </head>
 <body>
     <div class="container">
@@ -54,12 +58,24 @@
     </div>
 
 
-    <div id="cookie-banner" class="cookie-container">
-
-       <p>This site uses cookies to improve user experience and analyze traffic. <a href="/cookie-policy" style="color: #FFD700;">Learn more</a>.</p>
-       <button id="reject-cookies" class="action-button cookie-button">Reject</button>
-       <button id="accept-cookies" class="action-button cookie-button">Accept</button>
-    </div>
+    <section class="about">
+        <h2>How it works</h2>
+        <p>StegoApp hides a text inside a photo. The result looks like the original photo, and only someone with the password can extract the message with StegoApp.</p>
+        <ol>
+            <li>Choose a photo and write the message and a password.</li>
+            <li>Download the new photo and share it.</li>
+            <li>The other person opens it in StegoApp, chooses to extract and enters the password.</li>
+        </ol>
+        <h2>Questions</h2>
+        <h3>Are my photos uploaded?</h3>
+        <p>No. The photo, the message and the password are processed in your browser.</p>
+        <h3>Does the message survive social networks?</h3>
+        <p>The method is robust, made to resist the compression that social networks apply. Each network treats photos in its own way, and changes it over time, so try it first with a message that does not matter.</p>
+        <h3>How long can the message be?</h3>
+        <p>It depends on the photo. Robust methods hold less than others, so keep it short. StegoApp tells you if it does not fit.</p>
+        <h3>Can it read messages hidden with other tools?</h3>
+        <p>No, only those hidden with StegoApp. To hide files, or longer messages in images that are sent as files, use <a href="https://hstego.com/" target="_blank" rel="noopener">HStego</a>. To check whether an image has hidden data, use <a href="https://stegoscan.com/" target="_blank" rel="noopener">StegoScan</a>.</p>
+    </section>
 
 
     <script src="script.js"></script> 
